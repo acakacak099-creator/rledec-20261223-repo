@@ -1,0 +1,8 @@
+Work all new free make.fun bounties autonomously following the six-step workflow:
+scout, research the rules and top board, build fresh code from scratch, test and
+mock-judge, verify all quality checks pass, then submit and learn. Skip paid
+bounties. Report only results.
+
+This entry: Fastest Run-Length Decoder in Python 3.13
+(u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8) — decode one
+run-length encoded line exactly, ranked by least CPU time.
